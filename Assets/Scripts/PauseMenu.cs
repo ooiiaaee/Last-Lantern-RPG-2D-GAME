@@ -24,19 +24,23 @@ public class PauseMenu : MonoBehaviour
         new GameObject("PauseMenu").AddComponent<PauseMenu>();
     }
 
-    static readonly Color Ink = new Color(0.93f, 0.9f, 0.82f, 1f);
-    static readonly Color Hot = new Color(1f, 0.82f, 0.42f, 1f);
-    static readonly Color Dim = new Color(0.6f, 0.58f, 0.54f, 1f);
+    static readonly Color Ink = new Color(0.95f, 0.92f, 0.84f, 1f);
+    static readonly Color Hot = new Color(1f, 0.8f, 0.4f, 1f);
+    static readonly Color Dim = new Color(0.62f, 0.6f, 0.68f, 1f);
+    static readonly Color Gold = new Color(0.88f, 0.69f, 0.31f, 1f);
+    static readonly Color Panel = new Color(0.08f, 0.07f, 0.12f, 0.97f);
 
     GameObject root;
     RectTransform window;
-    readonly List<Image> rows = new List<Image>();
+    readonly List<Text> rows = new List<Text>();
+    Image highlight, divider;
+    Text titleText;
+    Font font;
     string[] labels;
     int sel, page;
     bool lockedBefore;
     float music, sfx;
     List<GameOptions.Option> options;
-    Image titleImg;
     int Back => labels.Length - 1;
     bool IsSlider(int i) => page == 1 && i < 2;
     bool IsOption(int i) => page == 1 && i >= 2 && i < Back;
@@ -162,6 +166,7 @@ public class PauseMenu : MonoBehaviour
 
     void Build()
     {
+        font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         var canvasGo = new GameObject("PauseCanvas", typeof(Canvas), typeof(CanvasScaler));
         canvasGo.transform.SetParent(transform, false);
         var canvas = canvasGo.GetComponent<Canvas>();
@@ -173,45 +178,69 @@ public class PauseMenu : MonoBehaviour
         scaler.matchWidthOrHeight = 0.5f;
         root = canvasGo;
 
-        var dim = Img(canvasGo.transform, "Dim", null, new Color(0.02f, 0.02f, 0.05f, 0.72f));
+        var dim = Img(canvasGo.transform, "Dim", null, new Color(0.02f, 0.02f, 0.05f, 0.6f));
         var drt = (RectTransform)dim.transform;
         drt.anchorMin = Vector2.zero; drt.anchorMax = Vector2.one; drt.offsetMin = drt.offsetMax = Vector2.zero;
 
-        var win = Img(canvasGo.transform, "Window", PixelIcons.DialogPanel, Color.white);
-        ParchmentScope.On(canvasGo);
-        win.type = Image.Type.Sliced;
-        window = (RectTransform)win.transform;
-        window.sizeDelta = new Vector2(760f, 560f);
+        var edge = Img(canvasGo.transform, "Edge", null, Gold);
+        window = (RectTransform)edge.transform;
+        var win = Img(window, "Window", null, Panel);
+        var wrt = (RectTransform)win.transform;
+        wrt.anchorMin = Vector2.zero; wrt.anchorMax = Vector2.one;
+        wrt.offsetMin = new Vector2(4f, 4f); wrt.offsetMax = new Vector2(-4f, -4f);
 
-        var title = PixelFont.RenderFancy("Paused");
-        titleImg = Img(window, "Title", title, Color.white);
-        ((RectTransform)titleImg.transform).sizeDelta = new Vector2(title.rect.width * 6f, title.rect.height * 6f);
+        titleText = Label(window, 66);
+        titleText.text = "Paused";
+        titleText.color = Gold;
+        divider = Img(window, "Divider", null, new Color(Gold.r, Gold.g, Gold.b, 0.6f));
+        ((RectTransform)divider.transform).sizeDelta = new Vector2(220f, 3f);
 
-        for (int i = 0; i < 10; i++) rows.Add(Img(window, "Row" + i, null, Ink));
+        highlight = Img(window, "Highlight", null, new Color(Gold.r, Gold.g, Gold.b, 0.16f));
+        for (int i = 0; i < 10; i++) rows.Add(Label(window, 44));
         root.SetActive(false);
+    }
+
+    Text Label(Transform parent, int size)
+    {
+        var go = new GameObject("Text", typeof(RectTransform), typeof(Text));
+        go.AddComponent<PixelTextView>();
+        go.transform.SetParent(parent, false);
+        var rt = (RectTransform)go.transform;
+        rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
+        rt.sizeDelta = new Vector2(1000f, 80f);
+        var t = go.GetComponent<Text>();
+        t.font = font;
+        t.fontSize = size;
+        t.alignment = TextAnchor.MiddleCenter;
+        t.horizontalOverflow = HorizontalWrapMode.Overflow;
+        t.verticalOverflow = VerticalWrapMode.Overflow;
+        t.raycastTarget = false;
+        return t;
     }
 
     void Refresh()
     {
         int n = labels.Length;
-        float gap = n > 4 ? 66f : 96f, scale = n > 4 ? 4f : 5f;
-        float h = 250f + n * gap;
-        window.sizeDelta = new Vector2(page == 1 ? 1100f : 760f, h);
-        ((RectTransform)titleImg.transform).anchoredPosition = new Vector2(0f, h * 0.5f - 90f);
-        for (int i = 0; i < rows.Count; i++)
-            ((RectTransform)rows[i].transform).anchoredPosition = new Vector2(0f, h * 0.5f - 200f - i * gap);
+        float gap = n > 4 ? 64f : 84f;
+        float w = page == 1 ? 900f : 620f;
+        float h = 240f + (n - 1) * gap;
+        window.sizeDelta = new Vector2(w, h);
+        float top = h * 0.5f;
+        ((RectTransform)titleText.transform).anchoredPosition = new Vector2(0f, top - 70f);
+        ((RectTransform)divider.transform).anchoredPosition = new Vector2(0f, top - 120f);
         for (int i = 0; i < rows.Count; i++)
         {
-            bool on = i < labels.Length;
+            bool on = i < n;
             rows[i].gameObject.SetActive(on);
             if (!on) continue;
-            string text = (i == sel ? "> " : "") + labels[i] + (i == sel ? " <" : "");
-            if (IsSlider(i) || IsOption(i)) text = labels[i];
-            var sp = PixelFont.Render(text, 4);
-            rows[i].sprite = sp;
-            ((RectTransform)rows[i].transform).sizeDelta = new Vector2(sp.rect.width * scale, sp.rect.height * scale);
+            ((RectTransform)rows[i].transform).anchoredPosition = new Vector2(0f, top - 170f - i * gap);
+            ((RectTransform)rows[i].transform).sizeDelta = new Vector2(w - 80f, gap - 12f);
+            rows[i].text = labels[i];
             rows[i].color = i == sel ? Hot : (page == 1 && i == Back ? Dim : Ink);
         }
+        var hrt = (RectTransform)highlight.transform;
+        hrt.sizeDelta = new Vector2(w - 80f, gap - 12f);
+        hrt.anchoredPosition = new Vector2(0f, top - 170f - sel * gap);
     }
 
     static Image Img(Transform parent, string name, Sprite sprite, Color color)

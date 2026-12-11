@@ -20,7 +20,8 @@ public static class Branding
         PlayerSettings.SetIcons(UnityEditor.Build.NamedBuildTarget.Unknown, new[] { icon }, IconKind.Any);
 
         PlayerSettings.SplashScreen.show = true;
-        PlayerSettings.SplashScreen.showUnityLogo = false;
+        PlayerSettings.SplashScreen.showUnityLogo = true;
+        PlayerSettings.SplashScreen.drawMode = PlayerSettings.SplashScreen.DrawMode.UnityLogoBelow;
         PlayerSettings.SplashScreen.backgroundColor = new Color(0.08f, 0.07f, 0.13f, 1f);
         PlayerSettings.SplashScreen.unityLogoStyle = PlayerSettings.SplashScreen.UnityLogoStyle.LightOnDark;
         PlayerSettings.SplashScreen.animationMode = PlayerSettings.SplashScreen.AnimationMode.Dolly;

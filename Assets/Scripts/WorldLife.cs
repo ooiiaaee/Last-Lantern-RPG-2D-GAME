@@ -164,6 +164,13 @@ public class Weather : MonoBehaviour
     float strength = 1f, nextGust, gustUntil, nextBolt;
     SpriteRenderer haze;
     static Sprite px;
+    Rect[] rooms;
+
+    public static bool Indoors(Vector2 p, Rect[] rooms)
+    {
+        foreach (var r in rooms) if (r.Contains(p)) return true;
+        return false;
+    }
 
     void Start()
     {
@@ -192,6 +199,11 @@ public class Weather : MonoBehaviour
             haze.sortingOrder = 8590;
             haze.color = new Color(0.7f, 0.3f, 0.2f, 0f);
         }
+        var list = new System.Collections.Generic.List<Rect>();
+        foreach (var d in FindObjectsByType<DoorPortal>(FindObjectsSortMode.None))
+            if (d.requireDirection == DoorPortal.Direction.Up && d.destinationUsesBounds)
+                list.Add(Rect.MinMaxRect(d.destinationBoundsMin.x, d.destinationBoundsMin.y, d.destinationBoundsMax.x, d.destinationBoundsMax.y));
+        rooms = list.ToArray();
         nextGust = Time.time + Random.Range(10f, 25f);
         nextBolt = Time.time + Random.Range(15f, 40f);
     }
@@ -233,6 +245,8 @@ public class Weather : MonoBehaviour
         if (cam == null) return;
         float hh = cam.orthographicSize, hw = hh * cam.aspect;
         Vector2 c = cam.transform.position;
+        bool inside = Indoors(c, rooms);
+        if (haze != null) haze.enabled = !inside;
 
         if (gusty)
         {
@@ -246,7 +260,7 @@ public class Weather : MonoBehaviour
             haze.transform.localScale = new Vector3(hw * 2.4f * 16f, hh * 2.4f * 16f, 1f);
             haze.color = new Color(0.7f, 0.3f, 0.2f, 0.18f * strength * GameOptions.Flash);
         }
-        if (kind == Kind.Rain && !gusty && Time.time > nextBolt)
+        if (kind == Kind.Rain && !gusty && !inside && Time.time > nextBolt)
         {
             nextBolt = Time.time + Random.Range(25f, 50f);
             if (PrologueHUD.Instance != null) PrologueHUD.Instance.Flash(new Color(0.85f, 0.9f, 1f, 0.25f), 0.35f);
@@ -255,7 +269,7 @@ public class Weather : MonoBehaviour
 
         for (int i = 0; i < drops.Length; i++)
         {
-            bool on = i < Mathf.CeilToInt(drops.Length * strength);
+            bool on = !inside && i < Mathf.CeilToInt(drops.Length * strength);
             srs[i].enabled = on;
             Vector2 p = (Vector2)drops[i].position + vel[i] * (kind == Kind.Dust ? (0.5f + strength) : 1f) * Time.deltaTime;
             if (kind == Kind.Snow) p.x += Mathf.Sin(Time.time * 1.3f + i) * 0.2f * Time.deltaTime;
