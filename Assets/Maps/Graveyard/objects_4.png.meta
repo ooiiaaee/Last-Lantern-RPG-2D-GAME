@@ -1,0 +1,987 @@
+fileFormatVersion: 2
+guid: 65e182fc6878b964eb74fa4a31178542
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5827036235235072648
+    second: objects_4_0
+  - first:
+      213: 8375394419320736764
+    second: objects_4_1
+  - first:
+      213: 6079290732163745801
+    second: objects_4_2
+  - first:
+      213: -2609067258626919008
+    second: objects_4_3
+  - first:
+      213: 3057859847632353909
+    second: objects_4_4
+  - first:
+      213: 9023677056771903610
+    second: objects_4_5
+  - first:
+      213: 8662098009600737933
+    second: objects_4_6
+  - first:
+      213: 3170007745077255025
+    second: objects_4_7
+  - first:
+      213: 5603728304869767973
+    second: objects_4_8
+  - first:
+      213: 1249938963002563524
+    second: objects_4_9
+  - first:
+      213: 2716245235600937134
+    second: objects_4_10
+  - first:
+      213: -2953875836844921618
+    second: objects_4_11
+  - first:
+      213: -7035910736094257515
+    second: objects_4_12
+  - first:
+      213: -1571614525473374640
+    second: objects_4_13
+  - first:
+      213: 978658406440385957
+    second: objects_4_14
+  - first:
+      213: 3730537490652151737
+    second: objects_4_15
+  - first:
+      213: 2693279680734969110
+    second: objects_4_16
+  - first:
+      213: -7213200035214063100
+    second: objects_4_17
+  - first:
+      213: 8797490760660994
+    second: objects_4_18
+  - first:
+      213: -7216337864396690817
+    second: objects_4_19
+  - first:
+      213: 8285567194761180168
+    second: objects_4_20
+  - first:
+      213: 3011919229897766828
+    second: objects_4_21
+  - first:
+      213: 9214058781232991235
+    second: objects_4_22
+  - first:
+      213: -9137598271626097602
+    second: objects_4_23
+  - first:
+      213: 1665120176821840409
+    second: objects_4_24
+  - first:
+      213: -2384045220252348028
+    second: objects_4_25
+  - first:
+      213: -6691027851535755963
+    second: objects_4_26
+  - first:
+      213: 2557135212989660334
+    second: objects_4_27
+  - first:
+      213: 3077466227648526534
+    second: objects_4_28
+  - first:
+      213: -2469031746924871995
+    second: objects_4_29
+  - first:
+      213: -124106368765682972
+    second: objects_4_30
+  - first:
+      213: -1482555637713340714
+    second: objects_4_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Graveyard_4_0
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 437
+        width: 24
+        height: 23
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1113f6f54106db5489212907b0221c1e
+      internalID: 2086862914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 441
+        width: 16
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313e03afa53a14c40b4aaa8ee1fedfda
+      internalID: -372834117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 391
+        width: 10
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f6f526e8c778d4782a2bdd92430693
+      internalID: -555489309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 392
+        width: 8
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab981c8b704781469b0b9134beef315
+      internalID: -1330530020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 372
+        width: 18
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7bfbd7651c31c74b9c2f3f6c55a0af0
+      internalID: -1930820352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_5
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 360
+        width: 15
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85a44fadcced89488b3c7a13990a218
+      internalID: 192095618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 343
+        width: 16
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1e2129f56da2943aa5d17dbf4af7c7
+      internalID: 458713911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_7
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 325
+        width: 24
+        height: 23
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d489b732c9949e4b9f759affa3ca1af
+      internalID: -209712942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_8
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 320
+        width: 11
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d728a242df066b409756d5acc3cb8e2
+      internalID: -856144781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_9
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 319
+        width: 8
+        height: 11
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0355a39e01fa944f8cfca82eb0c7b54
+      internalID: -1142410849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_10
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 312
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2c24346f7d0c147bd37d01491f1278
+      internalID: -1907158120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 312
+        width: 11
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b5b987d5bf4044b8be852514e468ed
+      internalID: -1392794842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_12
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 289
+        width: 22
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4fe87107e669d546ad0f2fc54016fbb
+      internalID: 1468627834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_13
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 261
+        width: 16
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8006252a72129468771ffc3738d1db
+      internalID: 1803737823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_14
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 262
+        width: 13
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dea2dde1cd559244c974185de0a9e2bb
+      internalID: -2025357977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 242
+        width: 37
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0cd2b29b80bc5949afb3926aa7eb493
+      internalID: 1977778269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 243
+        width: 24
+        height: 23
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9af280a47222243bf19b452ba80277
+      internalID: -226975626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_17
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 184
+        width: 9
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 903fbb3ecf0e29640bc2d4a0e46fc532
+      internalID: -715685297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 183
+        width: 12
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dbb7715cd292445b58922d0bddacc0
+      internalID: -395939085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_19
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 144
+        width: 27
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba4e4018d733bf347a6778834726cffb
+      internalID: -1753529379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_20
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 167
+        width: 13
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ff61a15a13574748a95a73ac6e1dbd1
+      internalID: 2092957978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_21
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 148
+        width: 18
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08771b01633d7fb46aea4604b85366f5
+      internalID: 1239812147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_22
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 128
+        width: 15
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654ab5758edd617439240e275e817cf7
+      internalID: 22458540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_23
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 114
+        width: 16
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0da3ae8d3126d64a85c5f313fdeb07a
+      internalID: -1285183694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_24
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 116
+        width: 17
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dadd20032699254aadb66f8f0061c62
+      internalID: -1086668583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_25
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 106
+        width: 30
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d5633a7bb85c543a082bdce020fcee
+      internalID: 1827608888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_26
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 122
+        width: 3
+        height: 3
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16453ae4fe0158a459edbc0ba4e59181
+      internalID: -476432887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_27
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 104
+        width: 19
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1651235cbf262364fbd4714c51d21a1c
+      internalID: -1588024776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_28
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 104
+        width: 14
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c1b63b28a16cc542a4474c5a47d4acd
+      internalID: -782500868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_29
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 89
+        width: 11
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b104257c6ba9a4db0ba419717e469f
+      internalID: 1005178655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_30
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 87
+        width: 16
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e844fbbf923a12348aa7d85b6aa53d68
+      internalID: 695836761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_31
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 84
+        width: 13
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e494248efbf3074aa3cf670948a774f
+      internalID: 706951227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graveyard_4_32
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 67
+        width: 35
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95203fa9f4545ca4caa579f1fd689b29
+      internalID: 788196681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18c61ea975774424d8aa4c48e1dc0074
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Graveyard_4_0: 2086862914
+      Graveyard_4_1: -372834117
+      Graveyard_4_10: -1907158120
+      Graveyard_4_11: -1392794842
+      Graveyard_4_12: 1468627834
+      Graveyard_4_13: 1803737823
+      Graveyard_4_14: -2025357977
+      Graveyard_4_15: 1977778269
+      Graveyard_4_16: -226975626
+      Graveyard_4_17: -715685297
+      Graveyard_4_18: -395939085
+      Graveyard_4_19: -1753529379
+      Graveyard_4_2: -555489309
+      Graveyard_4_20: 2092957978
+      Graveyard_4_21: 1239812147
+      Graveyard_4_22: 22458540
+      Graveyard_4_23: -1285183694
+      Graveyard_4_24: -1086668583
+      Graveyard_4_25: 1827608888
+      Graveyard_4_26: -476432887
+      Graveyard_4_27: -1588024776
+      Graveyard_4_28: -782500868
+      Graveyard_4_29: 1005178655
+      Graveyard_4_3: -1330530020
+      Graveyard_4_30: 695836761
+      Graveyard_4_31: 706951227
+      Graveyard_4_32: 788196681
+      Graveyard_4_4: -1930820352
+      Graveyard_4_5: 192095618
+      Graveyard_4_6: 458713911
+      Graveyard_4_7: -209712942
+      Graveyard_4_8: -856144781
+      Graveyard_4_9: -1142410849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
