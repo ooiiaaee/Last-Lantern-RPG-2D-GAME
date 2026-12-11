@@ -10,6 +10,7 @@ public static class BuildAndroid
     [MenuItem("Tools/Build Android APK")]
     public static void Build()
     {
+        Branding.Apply();
         PlayerSettings.productName = "The Last Lantern";
         PlayerSettings.SetApplicationIdentifier(UnityEditor.Build.NamedBuildTarget.Android, "com.jezvy.thelastlantern");
         PlayerSettings.bundleVersion = "1.0";

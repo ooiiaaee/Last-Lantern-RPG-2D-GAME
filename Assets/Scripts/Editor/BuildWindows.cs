@@ -10,6 +10,7 @@ public static class BuildWindows
     [MenuItem("Tools/Build Windows")]
     public static void Build()
     {
+        Branding.Apply();
         PlayerSettings.productName = "The Last Lantern";
         PlayerSettings.bundleVersion = "1.0";
         PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
